@@ -1,0 +1,2 @@
+initV2();installV2();installV3();installEffort();installCoaching();installProfileUI();
+$('#settings').addEventListener('click',settings);window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});$('#splash-name').textContent=state.name;theme();setTimeout(()=>$('#splash').classList.add('hide'),1500);if(state.active)location.hash='training';render();setInterval(updateTimer,250);if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn);
